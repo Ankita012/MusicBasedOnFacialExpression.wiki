@@ -1,0 +1,8 @@
+After the image classification, we could successfully and accurately identify the emotions of the person, like anger, disgust, fear, happy, neutral, sad and surprise. And from this recognition, we get to know the mood of the user, which shows a list of songs like calm, happy, sad, or energetic songs. Using ResNet, we are getting 74.76% accuracy on mood detection from facial expression.
+Below is the web application, i.e., the GUI for our user interaction:
+Through the web application, users get a chance to interact and get a list of songs according to their mood. Here we are giving two options for putting images. The first option is to upload an image, and the second option is to take a picture using a webcam.
+![Mood-Music-AI-App](https://github.com/Ankita012/MusicBasedOnFacialExpression/assets/22776061/f9cc5ccc-ff34-4406-9b24-0b031f8dfb67)
+![Mood-Music-AI-App-Happy](https://github.com/Ankita012/MusicBasedOnFacialExpression/assets/22776061/7cecdf25-ff22-489b-97be-53446c0b5b30)
+First, we have uploaded one image, which has given the result correct, i.e., Happy, so the list of happy songs is listed according to their popularity.
+![Mood-Music-AI-App-Prediction](https://github.com/Ankita012/MusicBasedOnFacialExpression/assets/22776061/f904d755-eb66-433c-86be-f09baa7ec2f1)
+We have uploaded the next image, which gives a neutral result, so the list of happy songs is listed. Because we have a neutral face, we also have happy mood songs.
